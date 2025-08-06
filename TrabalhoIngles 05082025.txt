@@ -1,0 +1,72 @@
+
+Progress test 2 (Units 3–4)
+Name: Rogerio Fernando Machado Date: 05/08/2025
+
+Section 1: Vocabulary
+
+Keeping data is called data storage.
+
+The study of website traffic is called website analytics.
+
+It’s a good idea to have an external hard drive to back up your data.
+
+Technical support helps you with any problems.1 Complete the words in these sentences.
+
+
+
+2) Match words 5–8 to definitions a–d.
+
+5. meta tag → b invisible information on a website
+6. data validation → d cleaning and double-checking data
+7. visitor map → a information about where your visitors are from
+8. page optimisation → c increasing the number of visitors to your site
+
+
+3 Choose the correct words in italics.
+‘Do you want to know what the database is used
+(9) for? Well, it is used
+(10) to store information
+(11) about all our books. First, you must type
+(12) in your username. Then … ’
+
+
+Section 5: Listening
+1 ► 23 Listen. Are these sentences true (T) or false (F)?
+1 Chris wants to find the name of a book. ( T )
+2 He doesn’t know how to get the information. ( T )
+3 He can’t remember his user name. ( T )
+4 Tim uses his user name and password. ( F )
+5 The name of the book is Basic Spanish. ( F )
+6 The information Chris wants is in the second column.( F )
+
+
+
+
+
+
+There are several types of websites on the (1) internet. For example, a commercial website (2) sells products or services. These types of website are (3) used for promoting a business or service and are the most common type of website. When you (4) design a commercial website, it is important to make sure that your visitors can move around easily in your site. Poor (5) navigation makes it difficult for people to find what they are looking for and they will leave.
+
+A news website (6) provides information about current events and opinions. This kind of website should also encourage feedback from its visitors. In fact, many blogs are just a news site that covers current events and the views of the (7) webmasters and visitors. A personal website is a website (8) maintained by an individual for personal use. Though similar to a blog, a personal website is usually much larger and contains the personal interests, hobbies, etc. of the person controlling the website.
+
+___________________________________________________________________________________________________________________________________________________
+
+
+Describe the steps in website development:
+Firstly, talk to the customer about their requirements.
+
+Secondly, analyse the information gathered.
+
+Next, create a specification for the website.
+
+Then, design and develop the website based on the specification.
+
+After that, a specialist writes the content for the website.
+
+Then, the programmers do the HTML coding.
+
+Finally, test the website to make sure everything works correctly.
+
+
+
+
+
